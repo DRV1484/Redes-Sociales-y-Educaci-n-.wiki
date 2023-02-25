@@ -1,0 +1,1 @@
+[El uso de recursos tecnológicos](https://www.aacademica.org/elizabeth.ormart/143.pdf)
